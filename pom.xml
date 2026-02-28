@@ -41,7 +41,7 @@
 
   <name>URL SCM plugin</name>
   <description>Allows specification of URLs to poll and copy into the workspace</description>
-  <url>http://wiki.jenkins-ci.org/display/JENKINS/URL+SCM</url>
+  <url>https://github.com/jenkinsci/URLSCM-plugin</url>
 
   <licenses>
     <license>
